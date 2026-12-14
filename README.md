@@ -29,7 +29,7 @@ mridul = {
     "research":   ["Bayesian UQ", "SMC-ABC", "LLM fine-tuning", "clinical NLP"],
     "goal":       "uncertainty-aware AI for early oral cancer diagnosis",
     "background": ["BDS, licensed dentist", "Master's in Medical Technology, IIT Jodhpur × AIIMS"],
-    "building":   ["AlveoAI", "CellVerse"],
+    "building":   "AlveoAI",
     "motto":      "It is never too late to learn something.",
 }
 ```
