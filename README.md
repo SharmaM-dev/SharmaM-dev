@@ -58,9 +58,9 @@ mridul = {
 
 <p align="center"><i>My PhD in one line:</i></p>
 
-$$
-p(\text{diagnosis} \mid \text{note}) \;\approx\; p\big(\text{diagnosis} \;\big|\; \rho\big(\text{LLM}(\text{diagnosis}),\ \text{note}\big) \le \epsilon\big)
-$$
+```math
+p(\text{diagnosis} \mid \text{note}) \;\approx\; p\left(\text{diagnosis} \;\middle|\; \rho\big(\text{LLM}(\text{diagnosis}),\ \text{note}\big) \le \epsilon\right)
+```
 
 ### 🏆 &nbsp;Honours & highlights
 
@@ -94,9 +94,6 @@ $$
   <br/>
   <p align="center">
     <img src="https://streak-stats.demolab.com?user=SharmaM-dev&theme=transparent&hide_border=true&ring=2EA8C9&fire=2EA8C9&currStreakLabel=2EA8C9" alt="GitHub streak" />
-  </p>
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=SharmaM-dev&bg_color=00000000&color=2EA8C9&line=2c5364&point=2EA8C9&area=true&hide_border=true" width="100%" alt="Contribution graph" />
   </p>
 </details>
 
